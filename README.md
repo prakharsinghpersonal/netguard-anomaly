@@ -1,0 +1,1 @@
+# netguard-anomaly\n\n**NetGuard: Traffic Anomaly Detector - Real-time anomaly detection pipeline using Python and Kafka.**\n\n## Tech Stack\n- Python\n- Kafka\n- XGBoost\n- Docker\n
